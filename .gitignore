@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+
+
+# Environments
+.env
+env/
+
+
+# Project-specific files
+*.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~

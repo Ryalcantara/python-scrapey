@@ -1,0 +1,16 @@
+aiohttp==3.12.15
+aiohappyeyeballs==2.6.1
+aiosignal==1.4.0
+antiorm==1.2.1
+attrs==25.3.0
+beautifulsoup4==4.13.5
+certifi==2025.8.3
+charset-normalizer==3.4.3
+cssutils==2.11.1
+db==0.1.1
+db-sqlite3==0.0.1
+python-dotenv
+frozenlist
+multidict
+soupsieve
+yarl
